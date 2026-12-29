@@ -17,15 +17,10 @@
 
 # Agent guide for maven-reporting-api
 
-This file is read by automated agents (security scanners, code
-analyzers, AI assistants) operating on this repository.
-
 ## Security
 
-Security model: [SECURITY.md](./SECURITY.md)
-
-Agents that scan this repository should consult `SECURITY.md` and the
-threat model it links before reporting issues.
+Read [SECURITY.md](./SECURITY.md) and the linked threat model before reporting findings.
+Report suspected vulnerabilities privately.
 
 ## Compatibility
 
@@ -55,3 +50,8 @@ to format the files, then `mvn verify`. Run Spotless with JDK 17 or 21.
 ### Integration tests
 
 This module has no integration tests. Cover behavior with unit tests.
+
+## Regression checks
+
+Run a report compiled against the previous API with the changed API. Check the affected
+method through the caller used by the site plugin.
